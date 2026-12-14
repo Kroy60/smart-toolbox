@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Smart Toolbox - useful everyday tools in one app">
+  <title>Smart Toolbox</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Smart Toolbox home">
+      <span class="brand-icon">🧰</span>
+      <span><strong>Smart Toolbox</strong><small>Everyday tools, one place</small></span>
+    </a>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle theme" title="Toggle theme">☼</button>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="eyebrow">YOUR PERSONAL TOOLKIT</span>
+        <h1>Make everyday tasks <span>easier.</span></h1>
+        <p>Simple, useful tools that work right in your browser.</p>
+      </div>
+      <div class="hero-mark">✦</div>
+    </section>
+
+    <section class="search-row">
+      <label class="searchbox"><span>⌕</span><input id="toolSearch" type="search" placeholder="Search tools..." autocomplete="off"></label>
+    </section>
+
+    <section class="section-head">
+      <div><span class="eyebrow">QUICK ACCESS</span><h2>All tools</h2></div>
+      <span class="tool-count" id="toolCount">10 tools</span>
+    </section>
+
+    <section class="tools-grid" id="toolsGrid">
+      <button class="tool-card" data-tool="calculator"><span class="tool-icon blue">＋</span><span><b>Calculator</b><small>Everyday calculations</small></span><i>›</i></button>
+      <button class="tool-card" data-tool="notes"><span class="tool-icon violet">✎</span><span><b>Notes</b><small>Save quick notes</small></span><i>›</i></button>
+      <button class="tool-card" data-tool="converter"><span class="tool-icon green">⇄</span><span><b>Unit converter</b><small>Length, weight, temperature</small></span><i>›</i></button>
+      <button class="tool-card" data-tool="password"><span class="tool-icon amber">⌑</span><span><b>Password generator</b><small>Create strong passwords</small></span><i>›</i></button>
+      <button class="tool-card" data-tool="percentage"><span class="tool-icon pink">％</span><span><b>Percentage</b><small>Percent and discount</small></span><i>›</i></button>
+      <button class="tool-card" data-tool="stopwatch"><span class="tool-icon blue">◷</span><span><b>Stopwatch & timer</b><small>Track time</small></span><i>›</i></button>
+      <button class="tool-card" data-tool="date"><span class="tool-icon violet">▦</span><span><b>Date calculator</b><small>Find days between dates</small></span><i>›</i></button>
+      <button class="tool-card" data-tool="image"><span class="tool-icon green">▧</span><span><b>Image tools</b><small>Resize and compress images</small></span><i>›</i></button>
+      <button class="tool-card" data-tool="qr"><span class="tool-icon amber">▦</span><span><b>QR scanner</b><small>Scan with your camera</small></span><i>›</i></button>
+      <button class="tool-card" data-tool="flashlight"><span class="tool-icon pink">☼</span><span><b>Flashlight</b><small>Camera torch if supported</small></span><i>›</i></button>
+    </section>
+
+    <section class="info-panel">
+      <div><span class="eyebrow">PRIVATE BY DESIGN</span><h3>Your tools, your device.</h3><p>Notes and preferences are saved locally in this browser. No account is required.</p></div>
+      <span class="privacy-icon">⌂</span>
+    </section>
+  </main>
+
+  <footer>Smart Toolbox <span>•</span> <span id="year"></span></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head"><div><span class="eyebrow">SMART TOOLBOX</span><h2 id="modalTitle">Tool</h2></div><button class="icon-btn" id="closeModal" aria-label="Close">✕</button></div>
+      <div class="modal-content" id="modalContent"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

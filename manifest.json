@@ -1,0 +1,11 @@
+{
+  "name": "Smart Toolbox",
+  "short_name": "Toolbox",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e1625",
+  "theme_color": "#101827",
+  "description": "Useful everyday tools in one app",
+  "icons": []
+}

@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101827">
+
+    <title>Smart Toolbox</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>🧰 Smart Toolbox</h1>
+        <p>Your all-in-one utility app</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Welcome Back!</h2>
+            <p>What do you want to do today?</p>
+        </section>
+
+        <section class="tools-section">
+            <h2>My Tools</h2>
+
+            <div class="tools-grid">
+
+                <button class="tool-card" onclick="openTool('calculator')">
+                    <span>🧮</span>
+                    <p>Calculator</p>
+                </button>
+
+                <button class="tool-card" onclick="openTool('notes')">
+                    <span>📝</span>
+                    <p>Notes</p>
+                </button>
+
+                <button class="tool-card" onclick="openTool('converter')">
+                    <span>📏</span>
+                    <p>Converter</p>
+                </button>
+
+                <button class="tool-card" onclick="openTool('password')">
+                    <span>🔐</span>
+                    <p>Password</p>
+                </button>
+
+                <button class="tool-card" onclick="openTool('percentage')">
+                    <span>📊</span>
+                    <p>Percentage</p>
+                </button>
+
+                <button class="tool-card" onclick="openTool('stopwatch')">
+                    <span>⏱️</span>
+                    <p>Stopwatch</p>
+                </button>
+
+            </div>
+        </section>
+
+        <section class="about">
+            <h2>About Smart Toolbox</h2>
+            <p>
+                Simple tools to make your daily life easier.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Smart Toolbox © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

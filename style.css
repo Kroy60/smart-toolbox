@@ -1,0 +1,123 @@
+
+/* 1. Basic Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* 2. Header */
+.header {
+    background: #192538;
+    padding: 25px 18px;
+    text-align: center;
+    border-bottom: 1px solid #29374b;
+}
+
+.header h1 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #9eacc0;
+    font-size: 14px;
+}
+
+/* 3. Main Container */
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* 4. Welcome Section */
+.welcome {
+    background: linear-gradient(135deg, #2456a6, #5636a5);
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 28px;
+}
+
+.welcome h2 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.welcome p {
+    color: #dce7ff;
+    font-size: 14px;
+}
+
+/* 5. Tools Section */
+.tools-section h2 {
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+/* 6. Tool Cards */
+.tool-card {
+    background: #1b293d;
+    border: 1px solid #2c3b51;
+    border-radius: 16px;
+    padding: 22px 10px;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.tool-card span {
+    font-size: 32px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.tool-card p {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.tool-card:active {
+    transform: scale(0.95);
+    background: #293c58;
+}
+
+/* 7. About Section */
+.about {
+    margin-top: 30px;
+    padding: 20px;
+    background: #1b293d;
+    border-radius: 15px;
+}
+
+.about h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.about p {
+    color: #9eacc0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* 8. Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #8392a8;
+    font-size: 13px;
+}
